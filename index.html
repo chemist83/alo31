@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>İletişim Formu</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; max-width: 400px; margin: auto; }
+    input, textarea { width: 100%; padding: 8px; margin: 6px 0; box-sizing: border-box; }
+    button { padding: 10px 20px; background-color: #007BFF; color: white; border: none; cursor: pointer; }
+    button:hover { background-color: #0056b3; }
+  </style>
+</head>
+<body>
+
+  <h2>İletişim Formu</h2>
+  
+  <form action="https://formsubmit.co/cultizerzwaldeiz@gmail.com" method="POST">
+    <input type="text" name="name" placeholder="Adınız" required />
+    <textarea name="message" placeholder="Mesajınız" required></textarea>
+
+    <!-- Gönderim sonrası yönlendirme sayfası (isteğe bağlı) -->
+    <!-- <input type="hidden" name="_next" value="https://seninsiten.com/tesekkurler.html"> -->
+
+    <!-- Captcha devre dışı bırak (istersen kaldırabilirsin) -->
+    <input type="hidden" name="_captcha" value="false" />
+
+    <button type="submit">Gönder</button>
+  </form>
+
+</body>
+</html>
